@@ -1,0 +1,6 @@
+{
+  "name": "AutoCommerce",
+  "description": "An AI-powered autonomous platform to manage e-commerce operations and publish mobile apps to App Store and Google Play Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
